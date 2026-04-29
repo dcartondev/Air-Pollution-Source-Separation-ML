@@ -14,9 +14,30 @@ The model is trained on filtered local pollution events using chemical and meteo
 - Validation on unseen pollution events
 
 ## Results
-- Test R²: ~0.79
-- Strong performance for low concentration periods
-- Underprediction observed for high pollution events
+
+The model demonstrates strong predictive performance in estimating sulphate concentrations from chemical and meteorological variables.
+
+### Predicted vs Measured Sulphate
+![Predicted vs Measured](results/predicted_vs_measured.png)
+
+- Test R²: ~0.79  
+- Strong agreement with observed values, particularly at low to moderate concentrations  
+- Regression slope < 1 indicates underprediction at higher concentrations  
+
+---
+
+### Time Series Comparison
+![Time Series](results/time_series.png)
+
+- Model captures overall temporal trends and background variation  
+- Performs well during typical conditions  
+- Underpredicts peak pollution events, suggesting limitations in capturing extreme or regional contributions  
+
+---
+
+### Key Insight
+
+The model is effective at identifying **locally driven sulphate behaviour**, but larger pollution events are likely influenced by **regional transport and secondary formation processes**, which are more difficult to capture using local predictors alone.
 
 ## Tools
 Python, pandas, scikit-learn, matplotlib, XGBoost
