@@ -18,7 +18,7 @@ The model is trained on filtered local pollution events using chemical and meteo
 The model demonstrates strong predictive performance in estimating sulphate concentrations from chemical and meteorological variables.
 
 ### Predicted vs Measured Sulphate
-![Predicted vs Measured](results/predicted_vs_measured.png)
+![Predicted vs Measured](results/final_svr_timeseries.png)
 
 - Test R²: ~0.79  
 - Strong agreement with observed values, particularly at low to moderate concentrations  
